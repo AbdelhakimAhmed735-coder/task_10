@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'prodact_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -147,6 +148,16 @@ class HomeScreen extends StatelessWidget {
             ),
 
             child: Text("ENG: abdel_hakim", style: TextStyle(fontSize: 28)),
+          ),
+          IconButton(
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => ProdactScreen()),
+              );
+            },
+            icon: Icon(Icons.next_plan),
+            iconSize: 35,
           ),
         ],
       ),
