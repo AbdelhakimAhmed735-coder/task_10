@@ -31,7 +31,7 @@ class HomeScreen extends StatelessWidget {
                       116,
                       104,
                       104,
-                    ).withOpacity(.4),
+                    ).withOpacity(0.4),
                     blurRadius: 20,
                     spreadRadius: 3,
                   ),

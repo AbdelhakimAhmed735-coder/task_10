@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:task_10/home_screen.dart';
+import 'test.dart';
 
 class ProdactScreen extends StatelessWidget {
   const ProdactScreen({super.key});
@@ -49,6 +50,15 @@ class ProdactScreen extends StatelessWidget {
                   fit: BoxFit.cover,
                 ),
               ),
+            ),
+            IconButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => Test()),
+                );
+              },
+              icon: Icon(Icons.next_plan),
             ),
           ],
         ),
